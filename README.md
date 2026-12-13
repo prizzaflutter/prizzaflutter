@@ -1,61 +1,67 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Idriss Askour — Software Engineer and Mobile Developer" width="100%" />
+  <img src="assets/banner.png" width="100%" alt="Idriss Askour — Software Engineer and Mobile Developer; five years of development, 1K+ Google Play downloads, 1337 / 42 Network" />
 
-  **5+ years of development · 1337 / 42 Network · Morocco**
+  **Morocco · Open to full-time and remote opportunities**
 
   [LinkedIn](https://www.linkedin.com/in/idriss-askour-6bb64726a/) · [Email](mailto:idrissaskour6@gmail.com) · [Google Play](https://play.google.com/store/apps/details?id=com.prizzaflutter.blockbusterguest)
 </div>
 
-## `01 // PROFILE`
-
-I build mobile applications, full-stack platforms and reliable software systems. My core expertise is Flutter and Dart, complemented by backend architecture, native Android integration, systems programming and AI-assisted engineering.
-
-## `02 // SELECTED WORK`
+## 01 / Selected work
 
 <table>
-<tr><td width="50%"><img src="assets/farstep.svg" alt="Farstep — travel and exploration app, in development" width="100%"/></td><td width="50%"><img src="assets/docflow.svg" alt="DocFlow — collaborative workspace platform" width="100%"/></td></tr>
-<tr><td><img src="assets/irc.svg" alt="ft_irc — C++ TCP server" width="100%"/></td><td><a href="https://play.google.com/store/apps/details?id=com.prizzaflutter.blockbusterguest"><img src="assets/blockbuster.svg" alt="Block Buster — published Android game on Google Play" width="100%"/></a></td></tr>
+<tr>
+<td width="50%"><img src="assets/farstep.png" width="100%" alt="Farstep: travel and exploration platform"/><br/><strong>In development</strong> · Geolocation, offline persistence and gamification.</td>
+<td width="50%"><img src="assets/docflow.png" width="100%" alt="DocFlow: collaborative workspace"/><br/><strong>1337 team project</strong> · Workspace APIs, memberships and invitations.</td>
+</tr>
+<tr>
+<td><img src="assets/irc.png" width="100%" alt="ft_irc: multi-client TCP server"/><br/><strong>Systems project</strong> · Non-blocking sockets and message routing.</td>
+<td><a href="https://play.google.com/store/apps/details?id=com.prizzaflutter.blockbusterguest"><img src="assets/blockbuster.png" width="100%" alt="Block Buster: published Android game"/></a><br/><strong>Published on Google Play</strong> · Multiplayer challenges and rankings.</td>
+</tr>
 </table>
 
-Additional work: CrustyApp (food delivery and payments), Inception (containerized infrastructure), and MiniShell (UNIX shell programming).
+*Project illustrations are conceptual previews, not application screenshots.*
 
-## `03 // ENGINEERING STACK`
+## 02 / Engineering profile
 
-| Domain | Technologies |
-| :--- | :--- |
-| Mobile | Flutter · Dart · Kotlin · Platform Channels · Jetpack Compose |
-| Web & backend | React · TypeScript · JavaScript · Node.js · NestJS · Python · Django |
-| Data & cloud | PostgreSQL · Prisma · Firebase · Supabase · SQLite · PostGIS |
-| Systems & DevOps | C · C++ · Linux · Docker · NGINX · Git · GitHub Actions |
-| Architecture | Clean Architecture · MVVM · SOLID · Riverpod · BLoC/Cubit |
-| Integration & security | REST APIs · WebSockets · JWT · RBAC · Offline-first synchronization |
-| AI & automation | OpenAI API · MCP · AI-assisted development · Workflow automation |
+I build mobile applications, full-stack platforms and reliable software systems. My five years of development span professional, freelance, academic and personal projects. I focus on maintainable architecture, real-time communication, offline-first systems and AI-assisted engineering.
 
-## `04 // EXPERIENCE`
+## 03 / Technical toolkit
 
-| Organization | Role |
-| :--- | :--- |
-| Kool&Dev Studio | Mobile & Web Application Developer Intern |
-| Caisse Manager | Mobile Application Developer |
-| EcoWatt Maroc | Flutter Developer Intern |
-| Independent | Freelance Software & Mobile Developer |
+**Mobile engineering**  
+Flutter · Dart · Kotlin · Jetpack Compose · Platform Channels · Riverpod · BLoC/Cubit
 
-Computer science at **1337 Coding School (42 Network)**. Cisco CCNA networking training completed; certification exam pending.
+**Web & backend**  
+React · TypeScript · JavaScript · Node.js · NestJS · Python · Django · REST APIs
 
-## `05 // SYSTEM STATUS`
+**Data & infrastructure**  
+PostgreSQL · Prisma · Supabase · Firebase · SQLite · PostGIS · Docker · Linux · NGINX · GitHub Actions
+
+**Engineering practices**  
+Clean Architecture · MVVM · SOLID · JWT · RBAC · WebSockets · TCP/IP · C/C++ · Testing · MCP · OpenAI APIs
+
+## 04 / Experience
+
+- **Kool&Dev Studio** — Mobile & Web Application Developer Intern: business applications, API integration and automation.
+- **Caisse Manager** — Mobile Application Developer: Flutter, payment workflows and offline persistence.
+- **EcoWatt Maroc** — Flutter Developer Intern: real-time messaging, Firebase and synchronization.
+- **Independent** — Freelance software and mobile development.
+
+Computer science at **1337 Coding School / 42 Network**. CCNA networking training completed; certification exam pending.
+
+## 05 / System status
 
 ```text
-[BUILDING]   Farstep — Travel & Exploration
-[BUILDING]   Professional Engineering Portfolio
-[AVAILABLE] Full-time & Remote Opportunities
+[BUILDING]   Farstep — travel and exploration
+[BUILDING]   Professional engineering portfolio
+[AVAILABLE] Full-time and remote opportunities
 ```
 
 ---
 
 <div align="center">
 
-### Ready to build what matters.
+**Ready to build what matters.**
 
-[Connect on LinkedIn](https://www.linkedin.com/in/idriss-askour-6bb64726a/) · [Send me an email](mailto:idrissaskour6@gmail.com)
+[Connect on LinkedIn](https://www.linkedin.com/in/idriss-askour-6bb64726a/) · [Send an email](mailto:idrissaskour6@gmail.com)
 
 </div>
