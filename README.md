@@ -29,24 +29,102 @@ Currently studying computer science at **1337 / 42 Network** in Morocco.
 
 *Illustrations are conceptual, not application screenshots. Private source code is not included.*
 
+
 ## 03 / Technical expertise
 
-| Area | Technologies & practices |
-| :--- | :--- |
-| **Mobile** | Flutter, Dart, Kotlin, Jetpack Compose, Platform Channels, Riverpod, BLoC/Cubit |
-| **Web & backend** | React, TypeScript, JavaScript, NestJS, Node.js, Python, Django, REST APIs |
-| **Data & cloud** | PostgreSQL, Prisma, Supabase, Firebase, SQLite, PostGIS |
-| **Infrastructure** | Docker, Docker Compose, Linux, NGINX, GitHub Actions |
-| **Systems & architecture** | C, C++, TCP/IP, concurrency, WebSockets, Clean Architecture, MVVM, SOLID |
+### ◈ Mobile Engineering
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" />
+
+`Jetpack Compose` · `Platform Channels` · `Riverpod` · `BLoC/Cubit`  
+Cross-platform development, native integrations and mobile architecture.
+
+### ◈ Web & Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,nestjs,nodejs,python,django" />
+
+`REST APIs` · `WebSockets` · `Modular Architecture`  
+Scalable backend services and modern web applications.
+
+### ◈ Data & Cloud
+
+<img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,firebase,sqlite" />
+
+`PostGIS` · `Authentication` · `Real-time Sync` · `Offline Persistence`  
+Database integration, cloud services and local data management.
+
+### ◈ Infrastructure & DevOps
+
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,bash" />
+
+`Docker Compose` · `CI/CD` · `TLS` · `Environment Management`  
+Containerized infrastructure and automated development workflows.
+
+### ◈ Systems & Software Architecture
+
+<img src="https://skillicons.dev/icons?i=c,cpp" />
+
+`TCP/IP` · `Concurrency` · `Clean Architecture` · `MVVM` · `SOLID`  
+Systems programming, resource management and maintainable software design.
+
+---
 
 ## 04 / Professional experience
 
-| Experience | Engineering contributions |
-| :--- | :--- |
-| **Kool&Dev Studio** — Mobile & Web Application Developer Intern | Business applications, API integrations, caching and workflow automation. |
-| **Caisse Manager** — Mobile Application Developer | Flutter architecture, map integration, payment workflows and offline persistence. |
-| **EcoWatt Maroc** — Flutter Developer Intern | Real-time communication, Firebase integration and local data persistence. |
-| **Independent** — Freelance Developer | Mobile applications, backend integrations and administrative interfaces. |
+### ◈ Kool&Dev Studio
+
+**Mobile & Web Application Developer Intern**  
+`October 2026 — Present` · `Remote`
+
+> Business applications, API integrations, persistent caching and workflow automation.
+
+`Bubble` · `JavaScript` · `REST APIs` · `MMKV` · `Google Apps Script`
+
+---
+
+### ◈ Caisse Manager
+
+**Mobile Application Developer**  
+`February 2026 — April 2026` · `Rabat, Morocco`
+
+> Contributed to CrustyApp, implementing mobile architecture, map-based workflows, payment integration and offline persistence.
+
+`Flutter` · `Dart` · `Riverpod` · `Mapbox` · `CMI` · `SQLite`
+
+---
+
+### ◈ EcoWatt Maroc
+
+**Flutter Developer Intern**  
+`May 2023 — July 2023` · `Morocco`
+
+> Developed mobile features for field operations, real-time communication, notifications and local data persistence.
+
+`Flutter` · `Firebase` · `Ably` · `WebSockets` · `SQLite`
+
+---
+
+### ◈ Independent Development
+
+**Freelance Software Developer**  
+`Mobile & Full-Stack Projects`
+
+> Designed and developed mobile applications, backend integrations, administrative interfaces and independent software products.
+
+`Flutter` · `Kotlin` · `Firebase` · `Supabase` · `REST APIs` · `AI Integration`
+
+---
+
+<div align="center">
+
+`ENGINEERING` · `INNOVATION` · `CONTINUOUS LEARNING`
+
+</div>
+
+### Independent — Freelance Developer
+`Mobile applications` · `Backend integration` · `Admin interfaces`
+
+Built mobile applications, connected backend services, and created lightweight administrative interfaces for project needs.
 
 ## 05 / Public engineering repositories
 
