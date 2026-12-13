@@ -2,10 +2,24 @@
 
 <img src="assets/banner.png" width="100%" alt="Idriss Askour | Mobile and Full-Stack Software Engineer | 1337 / 42 Network" />
 
-**Open to full-time opportunities · Morocco · Remote or on-site**
 
-[LinkedIn](https://www.linkedin.com/in/idriss-askour-6bb64726a/) · [Email](mailto:idrissaskour6@gmail.com) · [Google Play](https://play.google.com/store/apps/details?id=com.prizzaflutter.blockbusterguest)
+<div align="center">
 
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-2EA043?style=flat-square)
+
+**Full-time · Remote / On-site · Morocco**
+
+<a href="https://www.linkedin.com/in/idriss-askour-6bb64726a/">
+  <img src="https://img.shields.io/badge/LinkedIn-12352B?style=for-the-badge&logo=linkedin&logoColor=72D4B2" alt="LinkedIn"/>
+</a>
+<a href="mailto:idrissaskour6@gmail.com">
+  <img src="https://img.shields.io/badge/Email_me-12352B?style=for-the-badge&logo=gmail&logoColor=72D4B2" alt="Email"/>
+</a>
+<a href="https://play.google.com/store/apps/details?id=com.prizzaflutter.blockbusterguest">
+  <img src="https://img.shields.io/badge/Google_Play-12352B?style=for-the-badge&logo=googleplay&logoColor=72D4B2" alt="Google Play"/>
+</a>
+
+</div>
 </div>
 
 ## 01 / About me
